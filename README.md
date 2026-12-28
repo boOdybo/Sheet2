@@ -1,9 +1,23 @@
 # Engineering Drawing — Illustrated Guide
 
-Arabic step-by-step educational guide to engineering drawing from the first line, including preparing a drawing sheet, practical objectives and detailed execution steps.
+**Interactive Arabic step-by-step drawing reference**
 
-## View locally
+A browsable guide to technical drawing from the first line. It breaks the drawing sequence into preparation, objectives and detailed execution steps.
 
-Open `index.html` with a modern browser. Preserve the adjacent source and asset paths. Check the existing media and third-party licenses before further reuse or deployment.
+[**Open the existing interactive website →**](https://boodybo.github.io/Sheet2/)
 
-[View the verified interactive GitHub Pages website](https://boodybo.github.io/Sheet2/).
+## What to explore
+
+- Illustrated drawing-sheet preparation.
+- Progressive step-by-step sequence.
+- Purpose and execution guidance for each step.
+
+## Run locally
+
+Clone or download this repository and open [`index.html`](index.html) in a modern browser. Keep the source and adjacent asset paths intact.
+
+- [`index.html`](index.html)
+
+## Scope and attribution
+
+Learning resource. Preserve the adjacent drawing assets and check their attribution before redistribution. Existing media and third-party licensing should be reviewed before further redistribution.
